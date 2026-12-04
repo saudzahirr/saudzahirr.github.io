@@ -9,7 +9,7 @@
   --leaf: #8cc63f;
   --sky: #32bbed;
   --gold: #fdb714;
-  --link: #0d75a4;
+  --link: #1e4d2b;
 
   --text: "Libre Baskerville", Baskerville, "Book Antiqua", Georgia, serif;
   --script: "Pinyon Script", "Snell Roundhand", "Apple Chancery", "Edwardian Script ITC", "Libre Baskerville", Georgia, serif;
@@ -486,6 +486,14 @@ main {
 .plain-list .status {
   color: var(--muted);
   font-size: 0.875rem;
+}
+
+.plain-list .pub-meta {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.6;
 }
 
 /* Inside an entry the entry's own rule separates groups, so the items go unruled */
